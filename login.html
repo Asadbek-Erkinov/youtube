@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - CDN Tube</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <a href="index.html" class="logo">
+        <svg width="32" height="24" viewBox="0 0 90 20" fill="currentColor">
+          <path d="M27.9727 3.12324C27.6435 1.89323 26.6768 0.926623 25.4468 0.597366C23.2197 0 14.285 0 14.285 0C14.285 0 5.35042 0 3.12323 0.597366C1.89323 0.926623 0.926623 1.89323 0.597366 3.12324C0 5.35042 0 10 0 10C0 10 0 14.6496 0.597366 16.8768C0.926623 18.1068 1.89323 19.0734 3.12323 19.4026C5.35042 20 14.285 20 14.285 20C14.285 20 23.2197 20 25.4468 19.4026C26.6768 19.0734 27.6435 18.1068 27.9727 16.8768C28.5701 14.6496 28.5701 10 28.5701 10C28.5701 10 28.5677 5.35042 27.9727 3.12324Z" fill="#FF0000"/>
+          <path d="M11.4253 14.2854L18.8477 10.0004L11.4253 5.71533V14.2854Z" fill="white"/>
+        </svg>
+        <span>CDN Tube</span>
+      </a>
+    </div>
+    
+    <div class="nav-right">
+      <button class="icon-btn" id="theme-toggle" title="Toggle theme" aria-label="Toggle dark/light mode">
+        <!-- Sun icon for light mode -->
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="theme-icon-sun">
+          <path d="M12 17.5C14.7614 17.5 17 15.2614 17 12.5C17 9.73858 14.7614 7.5 12 7.5C9.23858 7.5 7 9.73858 7 12.5C7 15.2614 9.23858 17.5 12 17.5Z"/>
+          <path d="M12 1.5V4.5M12 20.5V23.5M4.22 4.72L6.34 6.84M17.66 17.16L19.78 19.28M1.5 12.5H4.5M19.5 12.5H22.5M4.22 20.28L6.34 18.16M17.66 7.84L19.78 5.72"/>
+        </svg>
+        <!-- Moon icon for dark mode -->
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="theme-icon-moon">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Login Form -->
+  <main class="auth-container">
+    <div class="auth-card">
+      <h1>Login to CDN Tube</h1>
+      <form id="login-form" class="auth-form">
+        <div class="form-group">
+          <label for="email">Email or Username</label>
+          <input type="text" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required>
+        </div>
+        <div class="error-message" id="error-message"></div>
+        <button type="submit" class="btn-primary">Login</button>
+      </form>
+      <p class="auth-link">
+        Don't have an account? <a href="register.html">Register</a>
+      </p>
+    </div>
+  </main>
+
+  <script src="auth.js"></script>
+</body>
+</html>
